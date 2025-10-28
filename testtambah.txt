@@ -1,0 +1,2 @@
+coba tambah text ke dalam file tapi dengan text yang  berbeda
+coba tambah text lagi ke dalam file tapi dengan text yang  berbeda di baris baru
